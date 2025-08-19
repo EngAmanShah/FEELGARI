@@ -1,0 +1,24 @@
+/* src/assets/main.css */
+body {
+  margin: 0;
+  font-family: 'Somar', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+.control-arrow {
+  font-size: 2rem;
+  padding: 0.5rem;
+  color: #d1a646;
+  background-color: transparent;
+  border: none;
+}
+
+.control-dots span {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin: 0 4px;
+  cursor: pointer;
+}
